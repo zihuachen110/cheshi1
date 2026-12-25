@@ -1,5 +1,5 @@
 ﻿# Checklist
 - [x] create files
-- [ ] modify files
-- [ ] delete files
-- [ ] push to GitHub
+- [x] modify files
+- [x] delete files
+- [x] push to GitHub
